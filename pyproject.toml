@@ -24,7 +24,7 @@ classifiers = [
   "Topic :: Security",
 ]
 dependencies = [
-  "cryptography>=45,<50",
+  "cryptography>=45,<51",
   "jsonschema>=4.23,<5",
   "rfc8785>=0.1.4,<1",
 ]
